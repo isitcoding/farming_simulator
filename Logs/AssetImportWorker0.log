@@ -1,0 +1,786 @@
+Using pre-set license
+Built from 'tuanjie/1.6/staging' branch; Version is '2022.3.61t9 (2e9db1b79d2d) revision 3055025'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit Core' Language: 'en' Physical Memory: 16254 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Tuanjie\Hub\Editor\2022.3.61t9\Editor\Tuanjie.exe
+-adb2
+-batchMode
+-noUpm
+-disableFMOD
+-name
+AssetImportWorker0
+-projectPath
+C:/Users/Nayeem/Downloads/2D-Farming-Game-main/2D-Farming-Game-main
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+51619
+Successfully changed project path to: C:/Users/Nayeem/Downloads/2D-Farming-Game-main/2D-Farming-Game-main
+C:/Users/Nayeem/Downloads/2D-Farming-Game-main/2D-Farming-Game-main
+[Memory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [1412]  Target information:
+
+Player connection [1412]  * "[IP] 172.20.10.3 [Port] 0 [Flags] 2 [Guid] 3057394407 [EditorId] 3057394407 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-LAM9B0A) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [1412] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [1412] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+AS: AutoStreaming module initializing.
+Refreshing native plugins compatible for Editor in 31.96 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.61t9 (2e9db1b79d2d)
+[Subsystems] Discovering subsystems at path C:/Program Files/Tuanjie/Hub/Editor/2022.3.61t9/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Nayeem/Downloads/2D-Farming-Game-main/2D-Farming-Game-main/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics 630 (ID=0x3e9b)
+    Vendor:   Intel
+    VRAM:     8127 MB
+    Driver:   27.20.100.8729
+Initialize mono
+Mono path[0] = 'C:/Program Files/Tuanjie/Hub/Editor/2022.3.61t9/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Tuanjie/Hub/Editor/2022.3.61t9/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Tuanjie/Hub/Editor/2022.3.61t9/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=0.0.0.0:56204
+Begin MonoManager ReloadAssembly
+Registering precompiled tuanjie dll's ...
+Register platform support module: C:/Program Files/Tuanjie/Hub/Editor/2022.3.61t9/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Tuanjie/Hub/Editor/2022.3.61t9/Editor/Data/PlaybackEngines/WeixinMiniGameSupport/UnityEditor.WeixinMiniGame.Extensions.dll
+Register platform support module: C:/Program Files/Tuanjie/Hub/Editor/2022.3.61t9/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.022988 seconds.
+- Loaded All Assemblies, in  4.521 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WeixinMiniGame target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.349 seconds
+Domain Reload Profiling: 4867ms
+	BeginReloadAssembly (3940ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (50ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (105ms)
+	LoadAllAssembliesAndSetupDomain (405ms)
+		LoadAssemblies (3956ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (380ms)
+			TypeCache.Refresh (378ms)
+				TypeCache.ScanAssembly (359ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (349ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (286ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (13ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (3ms)
+			ProcessInitializeOnLoadAttributes (235ms)
+			ProcessInitializeOnLoadMethodAttributes (28ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.370 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WeixinMiniGame target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.541 seconds
+Domain Reload Profiling: 2904ms
+	BeginReloadAssembly (267ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (12ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (34ms)
+	RebuildCommonClasses (61ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (940ms)
+		LoadAssemblies (697ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (405ms)
+			TypeCache.Refresh (338ms)
+				TypeCache.ScanAssembly (301ms)
+			ScanForSourceGeneratedMonoScriptInfo (46ms)
+			ResolveRequiredComponents (18ms)
+	FinalizeReload (1542ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1190ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (133ms)
+			ProcessInitializeOnLoadAttributes (881ms)
+			ProcessInitializeOnLoadMethodAttributes (136ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
+Refreshing native plugins compatible for Editor in 11.03 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4141 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 29 unused Assets / (342.7 KB). Loaded Objects now: 4636.
+Memory consumption went from 164.0 MB to 163.7 MB.
+Total: 6.808400 ms (FindLiveObjects: 0.491900 ms CreateObjectMapping: 0.441900 ms MarkObjects: 5.617200 ms  DeleteObjects: 0.255600 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: f1b99f4b41accd8c7519ffbcf00fecd9 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 2287265.318206 seconds.
+  path: Assets/New 2D Renderer Data.asset
+  artifactKey: Guid(1386d2c0fa0e0fe49990a2dbf01096f0) Importer(PreviewImporter)
+Start importing Assets/New 2D Renderer Data.asset using Guid(1386d2c0fa0e0fe49990a2dbf01096f0) Importer(PreviewImporter)  -> (artifact id: 'd21679e8f9e1d860b94cab57e8af3e1c') in 0.020418 seconds
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/UniversalRenderPipelineGlobalSettings.asset
+  artifactKey: Guid(0858a883e267d3f4baa89700745a7cc4) Importer(PreviewImporter)
+Start importing Assets/UniversalRenderPipelineGlobalSettings.asset using Guid(0858a883e267d3f4baa89700745a7cc4) Importer(PreviewImporter)  -> (artifact id: '89a12b725a368445609a7ba9a67f4f19') in 0.002070 seconds
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 18.251236 seconds.
+  path: Assets/Abilities/AbleToMow.asset
+  artifactKey: Guid(352ca1103d6415a4fa56485bf328ff6f) Importer(PreviewImporter)
+Start importing Assets/Abilities/AbleToMow.asset using Guid(352ca1103d6415a4fa56485bf328ff6f) Importer(PreviewImporter)  -> (artifact id: '2cf461ecc31073c341c09a8bd14e3338') in 0.006142 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.022201 seconds.
+  path: Assets/Abilities/Waterable.asset
+  artifactKey: Guid(ed32e2053fa5f8044b92979efe83c29e) Importer(PreviewImporter)
+Start importing Assets/Abilities/Waterable.asset using Guid(ed32e2053fa5f8044b92979efe83c29e) Importer(PreviewImporter)  -> (artifact id: '58c52e5931f1872093060ea73c9781f8') in 0.007140 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/Abilities/Unable.asset
+  artifactKey: Guid(531a27e1b44eb754a863e537f600d545) Importer(PreviewImporter)
+Start importing Assets/Abilities/Unable.asset using Guid(531a27e1b44eb754a863e537f600d545) Importer(PreviewImporter)  -> (artifact id: '7ccb147ba5add1227cb0ba4a615ab085') in 0.037948 seconds
+Number of asset objects unloaded after import = 56
+========================================================================
+Received Import Request.
+  Time since last request: 38.964721 seconds.
+  path: Assets/Art/cash_display.png
+  artifactKey: Guid(bb829475b7614c3478205efe06cf8ebf) Importer(PreviewImporter)
+Start importing Assets/Art/cash_display.png using Guid(bb829475b7614c3478205efe06cf8ebf) Importer(PreviewImporter) Launched and connected shader compiler TuanjieShaderCompiler.exe after 0.17 seconds
+ -> (artifact id: '8b0587e2358b6b5f7ddd2cb06de831c8') in 0.400634 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Art/trunk.png
+  artifactKey: Guid(c8046358b94a183428968ac0d8d36b1e) Importer(PreviewImporter)
+Start importing Assets/Art/trunk.png using Guid(c8046358b94a183428968ac0d8d36b1e) Importer(PreviewImporter)  -> (artifact id: '21f60b1d2fe0a8aa32c4c8016e4e5c97') in 0.034282 seconds
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/Art/Plants.png
+  artifactKey: Guid(5e600f920a0664149b03b6c074709e66) Importer(PreviewImporter)
+Start importing Assets/Art/Plants.png using Guid(5e600f920a0664149b03b6c074709e66) Importer(PreviewImporter)  -> (artifact id: '70f2f6125a25d42cd7a15c961674ef9b') in 0.217156 seconds
+Number of asset objects unloaded after import = 37
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Art/treetop.png
+  artifactKey: Guid(1240751488bc089439dbed5034b0ea35) Importer(PreviewImporter)
+Start importing Assets/Art/treetop.png using Guid(1240751488bc089439dbed5034b0ea35) Importer(PreviewImporter)  -> (artifact id: '77a612a461dd7894ab396b670a5b6d9d') in 0.045450 seconds
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Art/markerNew.png
+  artifactKey: Guid(fbe57fbcbd5592d4c87f96591962a432) Importer(PreviewImporter)
+Start importing Assets/Art/markerNew.png using Guid(fbe57fbcbd5592d4c87f96591962a432) Importer(PreviewImporter)  -> (artifact id: 'b2b3adfeefa1856a813d679d99a58f1f') in 0.022858 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000112 seconds.
+  path: Assets/Art/stone_tile2.png
+  artifactKey: Guid(8f1b4006f3941294e81fed9dd5e35685) Importer(PreviewImporter)
+Start importing Assets/Art/stone_tile2.png using Guid(8f1b4006f3941294e81fed9dd5e35685) Importer(PreviewImporter)  -> (artifact id: 'aebbdbc11f3ff9df75494140f890e240') in 0.031648 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Art/objects.png
+  artifactKey: Guid(822b0a72c43f67b4b8465c9f6bcf5476) Importer(PreviewImporter)
+Start importing Assets/Art/objects.png using Guid(822b0a72c43f67b4b8465c9f6bcf5476) Importer(PreviewImporter)  -> (artifact id: '2fc5c8ea35cc5e14490311bf32b80b36') in 0.672874 seconds
+Number of asset objects unloaded after import = 143
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Art/wood.png
+  artifactKey: Guid(6c83f7695802a874c84490b461733dc7) Importer(PreviewImporter)
+Start importing Assets/Art/wood.png using Guid(6c83f7695802a874c84490b461733dc7) Importer(PreviewImporter)  -> (artifact id: 'cf329b7fdf75282bb77004e130b4ee94') in 0.031471 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000089 seconds.
+  path: Assets/Art/pixeland.PNG
+  artifactKey: Guid(4ba05a6a8d4cf6d49b8837d142848611) Importer(PreviewImporter)
+Start importing Assets/Art/pixeland.PNG using Guid(4ba05a6a8d4cf6d49b8837d142848611) Importer(PreviewImporter)  -> (artifact id: '26371eaff16047858772621910ac2418') in 0.036622 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Art/greenbird.png
+  artifactKey: Guid(b7e1403521ea6524baf228a5eb0c3b50) Importer(PreviewImporter)
+Start importing Assets/Art/greenbird.png using Guid(b7e1403521ea6524baf228a5eb0c3b50) Importer(PreviewImporter)  -> (artifact id: '8aeb691b6115784fc3602a5f0a51df83') in 0.136862 seconds
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Art/watergrass.png
+  artifactKey: Guid(ac49f611b1058f349afba9ccb4fd1727) Importer(PreviewImporter)
+Start importing Assets/Art/watergrass.png using Guid(ac49f611b1058f349afba9ccb4fd1727) Importer(PreviewImporter)  -> (artifact id: '5131772272ab81e2fbaeb393ba1bb72f') in 0.117160 seconds
+Number of asset objects unloaded after import = 20
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Art/chicken_walk.png
+  artifactKey: Guid(d8add658aa4c56f4c976ead397d9092e) Importer(PreviewImporter)
+Start importing Assets/Art/chicken_walk.png using Guid(d8add658aa4c56f4c976ead397d9092e) Importer(PreviewImporter)  -> (artifact id: 'ac0f57c226617be221c709565f6b0174') in 0.037800 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Art/rock.png
+  artifactKey: Guid(4ae2a4ad1ed698c49ba10e80d1714997) Importer(PreviewImporter)
+Start importing Assets/Art/rock.png using Guid(4ae2a4ad1ed698c49ba10e80d1714997) Importer(PreviewImporter)  -> (artifact id: '9430cad601cb72d3255baec227eb0974') in 0.073897 seconds
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Art/Wooden Axe.png
+  artifactKey: Guid(d6f51486401aa454aa15a188bf25a3b2) Importer(PreviewImporter)
+Start importing Assets/Art/Wooden Axe.png using Guid(d6f51486401aa454aa15a188bf25a3b2) Importer(PreviewImporter)  -> (artifact id: 'bc7ef8ffc54985fb7cb42df1c9dc9924') in 0.028518 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Art/Marker.png
+  artifactKey: Guid(1756c97ab4a36cc48ae398af863fc9c9) Importer(PreviewImporter)
+Start importing Assets/Art/Marker.png using Guid(1756c97ab4a36cc48ae398af863fc9c9) Importer(PreviewImporter)  -> (artifact id: 'fcaf2b60406c9b1f4242b83e00679171') in 0.027988 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Art/chicken_eat.png
+  artifactKey: Guid(8151b4bfde1b7644c9f94c18c92d3d83) Importer(PreviewImporter)
+Start importing Assets/Art/chicken_eat.png using Guid(8151b4bfde1b7644c9f94c18c92d3d83) Importer(PreviewImporter)  -> (artifact id: '5555a04f30bb5ff2c46851082f6bb753') in 0.040344 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Art/Inventory.png
+  artifactKey: Guid(959215d72db39a84e86425c52f916941) Importer(PreviewImporter)
+Start importing Assets/Art/Inventory.png using Guid(959215d72db39a84e86425c52f916941) Importer(PreviewImporter)  -> (artifact id: '67e6ef1ce94d6aa568298cf1eae48218') in 0.045444 seconds
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Art/store.png
+  artifactKey: Guid(6b6aa515355dae340ac5529f315d1968) Importer(PreviewImporter)
+Start importing Assets/Art/store.png using Guid(6b6aa515355dae340ac5529f315d1968) Importer(PreviewImporter)  -> (artifact id: '8fb705d2d8e19d00bed53f7dbf375fb6') in 0.037953 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Art/grass.png
+  artifactKey: Guid(3b5470695768fe84399b2e02caf1d569) Importer(PreviewImporter)
+Start importing Assets/Art/grass.png using Guid(3b5470695768fe84399b2e02caf1d569) Importer(PreviewImporter)  -> (artifact id: 'a3f016e62a83b715fcad83f632a08e8d') in 0.128972 seconds
+Number of asset objects unloaded after import = 20
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Art/shovel.png
+  artifactKey: Guid(7921c61171a5ff64cb2d8bd668114fb3) Importer(PreviewImporter)
+Start importing Assets/Art/shovel.png using Guid(7921c61171a5ff64cb2d8bd668114fb3) Importer(PreviewImporter)  -> (artifact id: '732518efde09e3118a7c439ac4300bb7') in 0.027375 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Art/foresttiles.gif
+  artifactKey: Guid(7d06ffc3df5acd644bb649b3b2e50df3) Importer(PreviewImporter)
+Start importing Assets/Art/foresttiles.gif using Guid(7d06ffc3df5acd644bb649b3b2e50df3) Importer(PreviewImporter)  -> (artifact id: 'a845e83621a5f923cd6cce0835c89818') in 0.042544 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 90.137689 seconds.
+  path: Assets/Tile Palettes/Grass2.asset
+  artifactKey: Guid(70d75a3454b503b428b599bc58c66cc9) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Grass2.asset using Guid(70d75a3454b503b428b599bc58c66cc9) Importer(PreviewImporter)  -> (artifact id: 'a34a9b1ef430e597e37c647a6107c681') in 0.142791 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Tile Palettes/Overworld_15.asset
+  artifactKey: Guid(47001858b43a1534d9c996ac82c580dc) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_15.asset using Guid(47001858b43a1534d9c996ac82c580dc) Importer(PreviewImporter)  -> (artifact id: 'a873e9b1f8b2adf11e9c1b4ee66fcad2') in 0.021363 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Tile Palettes/Overworld_10.asset
+  artifactKey: Guid(76d15e3b6eee20d49b8701012a3a0a88) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_10.asset using Guid(76d15e3b6eee20d49b8701012a3a0a88) Importer(PreviewImporter)  -> (artifact id: '4cf2b36fd4549695dd6347759da9f408') in 0.003373 seconds
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Tile Palettes/grass_17.asset
+  artifactKey: Guid(b4fcf6001014cc243980cea76070f2e4) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/grass_17.asset using Guid(b4fcf6001014cc243980cea76070f2e4) Importer(PreviewImporter)  -> (artifact id: '6d6470f26e315e0b8c486aab79fceb81') in 0.018260 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Tile Palettes/grass_4.asset
+  artifactKey: Guid(38cccd1205446aa468e861325c972e3d) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/grass_4.asset using Guid(38cccd1205446aa468e861325c972e3d) Importer(PreviewImporter)  -> (artifact id: '88110074aa57e31d018494fd78fbc7db') in 0.023859 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Tile Palettes/Overworld_1.asset
+  artifactKey: Guid(caece5ec8aacd8d41b16ec97bfa8501b) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_1.asset using Guid(caece5ec8aacd8d41b16ec97bfa8501b) Importer(PreviewImporter)  -> (artifact id: '4990f0122fb4ff2d3f799912ff53098f') in 0.023107 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Tile Palettes/markerNew.asset
+  artifactKey: Guid(33bc68aeb820d734a803d4ed8eddd877) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/markerNew.asset using Guid(33bc68aeb820d734a803d4ed8eddd877) Importer(PreviewImporter)  -> (artifact id: '69a4454fbb1dd0dd3c606e614b5387fa') in 0.020691 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tile Palettes/Overworld_20.asset
+  artifactKey: Guid(2f1a96daf348fa6448fcf38efea96f85) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_20.asset using Guid(2f1a96daf348fa6448fcf38efea96f85) Importer(PreviewImporter)  -> (artifact id: 'd1da4669f25ee9f793447a04fce009ba') in 0.022613 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Tile Palettes/grass_11.asset
+  artifactKey: Guid(3d493464c47916e4b94c0d59f67b4d3a) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/grass_11.asset using Guid(3d493464c47916e4b94c0d59f67b4d3a) Importer(PreviewImporter)  -> (artifact id: '07e3cf77ba2f38e4182e995b38d2d7fb') in 0.020608 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Tile Palettes/Overworld_23.asset
+  artifactKey: Guid(70860edf057028d4ea0bac92c7a61dfa) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_23.asset using Guid(70860edf057028d4ea0bac92c7a61dfa) Importer(PreviewImporter)  -> (artifact id: '70ecafc392b61d65a82ee1821a2bab64') in 0.020493 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Tile Palettes/Overworld_16.asset
+  artifactKey: Guid(ca5376f27a7f9024a943a37e657375ea) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_16.asset using Guid(ca5376f27a7f9024a943a37e657375ea) Importer(PreviewImporter)  -> (artifact id: 'fc284f39798d15b20ff9818b7366969e') in 0.027901 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tile Palettes/Overworld_24.asset
+  artifactKey: Guid(1af78cf54e1661e4eb3bb8dfb5ac0b40) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_24.asset using Guid(1af78cf54e1661e4eb3bb8dfb5ac0b40) Importer(PreviewImporter)  -> (artifact id: 'b2f757ed19651c03c31953e1631e23f6') in 0.023387 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/Tile Palettes/Overworld_4.asset
+  artifactKey: Guid(4c53fa1d3ed3cde4cbcbe7305546a91c) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_4.asset using Guid(4c53fa1d3ed3cde4cbcbe7305546a91c) Importer(PreviewImporter)  -> (artifact id: 'e0eeb9f6c74a4a1f6ada8b6ae74a92d3') in 0.018809 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Tile Palettes/Overworld_12.asset
+  artifactKey: Guid(6ac8287c47bf1fc498c4c088ba360175) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_12.asset using Guid(6ac8287c47bf1fc498c4c088ba360175) Importer(PreviewImporter)  -> (artifact id: 'd21108eb27ec40062159b80618db025b') in 0.019935 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Tile Palettes/grass_10.asset
+  artifactKey: Guid(ff4bcbd3e95ec6e4b828ed4d36501c74) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/grass_10.asset using Guid(ff4bcbd3e95ec6e4b828ed4d36501c74) Importer(PreviewImporter)  -> (artifact id: 'f29e73a44769d0dabd5061bed6a333e0') in 0.022457 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Tile Palettes/Overworld_19.asset
+  artifactKey: Guid(823da66594320f54080a56f9023cc02f) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_19.asset using Guid(823da66594320f54080a56f9023cc02f) Importer(PreviewImporter)  -> (artifact id: 'bba44a8f378f23877626b02bd8ec37aa') in 0.020438 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 8.376598 seconds.
+  path: Assets/Crops/Corn.asset
+  artifactKey: Guid(2ca849a126ce12e479f869a55c884e59) Importer(PreviewImporter)
+Start importing Assets/Crops/Corn.asset using Guid(2ca849a126ce12e479f869a55c884e59) Importer(PreviewImporter)  -> (artifact id: 'a63f0dd0177ee7c8cca9984889f6922f') in 0.004487 seconds
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Crops/Strawberry.asset
+  artifactKey: Guid(82a8fda556a0a28479a99ea47c6e900a) Importer(PreviewImporter)
+Start importing Assets/Crops/Strawberry.asset using Guid(82a8fda556a0a28479a99ea47c6e900a) Importer(PreviewImporter)  -> (artifact id: 'e0bf7ef87c0a34ade8a4008440698253') in 0.004248 seconds
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Crops/Tomato.asset
+  artifactKey: Guid(573a15f9be1b2904093f2fb1099b2b5c) Importer(PreviewImporter)
+Start importing Assets/Crops/Tomato.asset using Guid(573a15f9be1b2904093f2fb1099b2b5c) Importer(PreviewImporter)  -> (artifact id: '7624e99554eb7fc3d8790398b2adfced') in 0.005263 seconds
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 8.943751 seconds.
+  path: Assets/Inventory/Axe.asset
+  artifactKey: Guid(8495bbb0964a3544ea0d1ac61f2d2854) Importer(PreviewImporter)
+Start importing Assets/Inventory/Axe.asset using Guid(8495bbb0964a3544ea0d1ac61f2d2854) Importer(PreviewImporter)  -> (artifact id: '6e3b093bd7b9051b8e07365e128524f7') in 0.002599 seconds
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000645 seconds.
+  path: Assets/Inventory/Food_Corn.asset
+  artifactKey: Guid(bec8c09c7088fa746b9faaa0f8f96a37) Importer(PreviewImporter)
+Start importing Assets/Inventory/Food_Corn.asset using Guid(bec8c09c7088fa746b9faaa0f8f96a37) Importer(PreviewImporter)  -> (artifact id: '0b383a68c677c5239836393a86662a9f') in 0.002145 seconds
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000736 seconds.
+  path: Assets/Inventory/Food_Potato.asset
+  artifactKey: Guid(cfac03f7705cb774a842c305fcb0c688) Importer(PreviewImporter)
+Start importing Assets/Inventory/Food_Potato.asset using Guid(cfac03f7705cb774a842c305fcb0c688) Importer(PreviewImporter)  -> (artifact id: '50a754e8c142192c09fd3ff23202f1b6') in 0.002152 seconds
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Inventory/Food_Tomato.asset
+  artifactKey: Guid(c3c3beca5f8c45149a193d642a5f6ad3) Importer(PreviewImporter)
+Start importing Assets/Inventory/Food_Tomato.asset using Guid(c3c3beca5f8c45149a193d642a5f6ad3) Importer(PreviewImporter)  -> (artifact id: '3b2b00f6d566f4c2e3af8ba42b0306be') in 0.001936 seconds
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000198 seconds.
+  path: Assets/Inventory/Inventory.asset
+  artifactKey: Guid(f6136b0e5c6311d4b821f028c20bd111) Importer(PreviewImporter)
+Start importing Assets/Inventory/Inventory.asset using Guid(f6136b0e5c6311d4b821f028c20bd111) Importer(PreviewImporter)  -> (artifact id: '4e6899af96c62fff1a70ecc5125ccf02') in 0.012876 seconds
+Number of asset objects unloaded after import = 33
+========================================================================
+Received Import Request.
+  Time since last request: 4.702462 seconds.
+  path: Assets/Menu/BRLNSDB.TTF
+  artifactKey: Guid(ea01c6f2f0994fd4481e19b6e7968178) Importer(PreviewImporter)
+Start importing Assets/Menu/BRLNSDB.TTF using Guid(ea01c6f2f0994fd4481e19b6e7968178) Importer(PreviewImporter)  -> (artifact id: '6065c2869b4adfc3fe2c4730c66815a7') in 0.307308 seconds
+Number of asset objects unloaded after import = 23
+========================================================================
+Received Import Request.
+  Time since last request: 2.756819 seconds.
+  path: Assets/Menu/Materials/island_about.mat
+  artifactKey: Guid(900d05b9f1e8646478e3e13247e8b7c7) Importer(PreviewImporter)
+Start importing Assets/Menu/Materials/island_about.mat using Guid(900d05b9f1e8646478e3e13247e8b7c7) Importer(PreviewImporter)  -> (artifact id: '183ac3f8897690111a79e175fdfc85d8') in 0.102675 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 1.849643 seconds.
+  path: Assets/Prefabs/Bag.prefab
+  artifactKey: Guid(c6197e8aded27b5418467bb07287e045) Importer(PreviewImporter)
+Start importing Assets/Prefabs/Bag.prefab using Guid(c6197e8aded27b5418467bb07287e045) Importer(PreviewImporter)  -> (artifact id: '9c77e9253938f60337f9ffb59816298d') in 0.051568 seconds
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Prefabs/House.prefab
+  artifactKey: Guid(6183b360344caab49a8d93453140e9b1) Importer(PreviewImporter)
+Start importing Assets/Prefabs/House.prefab using Guid(6183b360344caab49a8d93453140e9b1) Importer(PreviewImporter)  -> (artifact id: '750afa6ccfb6a60f329bb07dec49099f') in 0.036053 seconds
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Prefabs/Shovel.prefab
+  artifactKey: Guid(c211af5c247620540ac7881cab7dc319) Importer(PreviewImporter)
+Start importing Assets/Prefabs/Shovel.prefab using Guid(c211af5c247620540ac7881cab7dc319) Importer(PreviewImporter)  -> (artifact id: '68d6e15776182bad8485f39af2c08038') in 0.032127 seconds
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Prefabs/InventoryButton.prefab
+  artifactKey: Guid(3e37410d7fd00ab40a64909847f8675e) Importer(PreviewImporter)
+Start importing Assets/Prefabs/InventoryButton.prefab using Guid(3e37410d7fd00ab40a64909847f8675e) Importer(PreviewImporter)  -> (artifact id: '3556e77bc9efb074edec7407237c4a13') in 0.012795 seconds
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Prefabs/WateringCan.prefab
+  artifactKey: Guid(da348baaaf2b3c1438b336471412fa34) Importer(PreviewImporter)
+Start importing Assets/Prefabs/WateringCan.prefab using Guid(da348baaaf2b3c1438b336471412fa34) Importer(PreviewImporter)  -> (artifact id: '895c106ae4774e378c466c3c10dc7a67') in 0.028777 seconds
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 16.066652 seconds.
+  path: Assets/Resources/bird_1_bluejay.png
+  artifactKey: Guid(f30fdf9845c2a6640930812bf548c3e2) Importer(PreviewImporter)
+Start importing Assets/Resources/bird_1_bluejay.png using Guid(f30fdf9845c2a6640930812bf548c3e2) Importer(PreviewImporter)  -> (artifact id: '198bc74f04cadbbaccd688ad144be425') in 0.197313 seconds
+Number of asset objects unloaded after import = 26
+========================================================================
+Received Import Request.
+  Time since last request: 202.234379 seconds.
+  path: Assets/Tile Palettes/Overworld_26.asset
+  artifactKey: Guid(5f44059950dc69e42b65c5ff73bbedc8) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_26.asset using Guid(5f44059950dc69e42b65c5ff73bbedc8) Importer(PreviewImporter)  -> (artifact id: 'a8c9f32c0e03c07795c52216e2ff79d6') in 0.024170 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Tile Palettes/Overworld_30.asset
+  artifactKey: Guid(fab25bdc809033c4580b18d552c7b3ef) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_30.asset using Guid(fab25bdc809033c4580b18d552c7b3ef) Importer(PreviewImporter)  -> (artifact id: '33cfa965729de988f23b414372a363bb') in 0.021147 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Tile Palettes/Overworld_36.asset
+  artifactKey: Guid(3bd582ed37bfd5b47b2886d7d63cd2a3) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_36.asset using Guid(3bd582ed37bfd5b47b2886d7d63cd2a3) Importer(PreviewImporter)  -> (artifact id: '6a350b9fc2a30d8de37d560cdbec32be') in 0.022186 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Tile Palettes/Overworld_35.asset
+  artifactKey: Guid(b36e81e6c48419949832605eed2860dd) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_35.asset using Guid(b36e81e6c48419949832605eed2860dd) Importer(PreviewImporter)  -> (artifact id: '078fb25ec3384721633232021aba5bb9') in 0.021287 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 1.468307 seconds.
+  path: Assets/Tile Palettes/Overworld_38.asset
+  artifactKey: Guid(fb5303c2b46df6b48936290b3cd17985) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_38.asset using Guid(fb5303c2b46df6b48936290b3cd17985) Importer(PreviewImporter)  -> (artifact id: '61babc9c2fc56f341a5131016e234eb3') in 0.032265 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Tile Palettes/Overworld_41.asset
+  artifactKey: Guid(30b1d106b60608d4491959c8b6e07802) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_41.asset using Guid(30b1d106b60608d4491959c8b6e07802) Importer(PreviewImporter)  -> (artifact id: '5ce4c28bc8d796b16a95187b54a9b30d') in 0.022566 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Tile Palettes/Overworld_46.asset
+  artifactKey: Guid(923f2d71f4d812d4b8fe2cb55071779b) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_46.asset using Guid(923f2d71f4d812d4b8fe2cb55071779b) Importer(PreviewImporter)  -> (artifact id: 'ad5a6530b1c6eeca20dac3d351fc551f') in 0.003877 seconds
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Tile Palettes/Overworld_45.asset
+  artifactKey: Guid(c41b0e440b7e77743bb681087d039bdd) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_45.asset using Guid(c41b0e440b7e77743bb681087d039bdd) Importer(PreviewImporter)  -> (artifact id: '80c4c267cf6fdbb24e8ed2cf5619001b') in 0.005708 seconds
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.059570 seconds.
+  path: Assets/Tile Palettes/Overworld_50.asset
+  artifactKey: Guid(3c242df6cd0da1e419130ad52eed6c18) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_50.asset using Guid(3c242df6cd0da1e419130ad52eed6c18) Importer(PreviewImporter)  -> (artifact id: '9d85c2aea315f6fe25e34c7d16f576ac') in 0.018980 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Tile Palettes/Overworld_52.asset
+  artifactKey: Guid(3c9415f838aa4104bae1f4d5fce42416) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_52.asset using Guid(3c9415f838aa4104bae1f4d5fce42416) Importer(PreviewImporter)  -> (artifact id: 'e3d8e911104a34767715299a33d14329') in 0.016023 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Tile Palettes/Overworld_70.asset
+  artifactKey: Guid(5f261569a47cf3e42a0b06a865418b01) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_70.asset using Guid(5f261569a47cf3e42a0b06a865418b01) Importer(PreviewImporter)  -> (artifact id: '42d3fa12157c9217748357349055d64b') in 0.022000 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/Tile Palettes/Overworld_65.asset
+  artifactKey: Guid(0fc6488a598bf0a4089f711eda3fc90b) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_65.asset using Guid(0fc6488a598bf0a4089f711eda3fc90b) Importer(PreviewImporter)  -> (artifact id: '18eb72fbcdf01235ec0d8a6d6720b7f9') in 0.021507 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Tile Palettes/Overworld_62.asset
+  artifactKey: Guid(8cb6d1d456c8fc245b9a87d21ba455b3) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_62.asset using Guid(8cb6d1d456c8fc245b9a87d21ba455b3) Importer(PreviewImporter)  -> (artifact id: 'a03581fe0187de6ea101732301214bb0') in 0.018696 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Tile Palettes/Overworld_68.asset
+  artifactKey: Guid(d82c75352d7be8546b5aae1f39e2eab5) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_68.asset using Guid(d82c75352d7be8546b5aae1f39e2eab5) Importer(PreviewImporter)  -> (artifact id: '95ac944e09c93007165398487aa9c2cc') in 0.027938 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Tile Palettes/Overworld_71.asset
+  artifactKey: Guid(b56d7ff0defbe904a97bfd1d8d69742d) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_71.asset using Guid(b56d7ff0defbe904a97bfd1d8d69742d) Importer(PreviewImporter)  -> (artifact id: '8e341af27e6378681e63b05411d9dbe5') in 0.028278 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Tile Palettes/Overworld_58.asset
+  artifactKey: Guid(c6afa16e1fbceb1478b2404f39d4989f) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_58.asset using Guid(c6afa16e1fbceb1478b2404f39d4989f) Importer(PreviewImporter)  -> (artifact id: '4c8cf626eca2fe27dfbc8dd042332a94') in 0.023193 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.528096 seconds.
+  path: Assets/Tile Palettes/Overworld_74.asset
+  artifactKey: Guid(d9c118fa6b7c5074e84f5500c5019408) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_74.asset using Guid(d9c118fa6b7c5074e84f5500c5019408) Importer(PreviewImporter)  -> (artifact id: '66778ebd0f168871f26e3d3aaa918d30') in 0.030872 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Tile Palettes/Overworld_80.asset
+  artifactKey: Guid(010c6a232c407294b862caaff534514a) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_80.asset using Guid(010c6a232c407294b862caaff534514a) Importer(PreviewImporter)  -> (artifact id: 'ec86624a604116057261d28ea5b70690') in 0.020797 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Tile Palettes/Overworld_82.asset
+  artifactKey: Guid(be89a335c898e5c4da142ca301e338d5) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_82.asset using Guid(be89a335c898e5c4da142ca301e338d5) Importer(PreviewImporter)  -> (artifact id: 'dd9cae1135d5614cf437015c26e314f8') in 0.020782 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Tile Palettes/Overworld_90.asset
+  artifactKey: Guid(83b4ec75b9139e5469bb5fda74cf9ee6) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_90.asset using Guid(83b4ec75b9139e5469bb5fda74cf9ee6) Importer(PreviewImporter)  -> (artifact id: '65ccd2a75597d3c712bcea869aeb5f85') in 0.022045 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Tile Palettes/Overworld_83.asset
+  artifactKey: Guid(1f500f21ca686c34bb0c3c68bbcc687c) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_83.asset using Guid(1f500f21ca686c34bb0c3c68bbcc687c) Importer(PreviewImporter)  -> (artifact id: 'bf11ab4309d727fd9405554594d70c93') in 0.003504 seconds
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Tile Palettes/Overworld_88.asset
+  artifactKey: Guid(9a3a6c8945c7a7a4aac2e80c220d0128) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_88.asset using Guid(9a3a6c8945c7a7a4aac2e80c220d0128) Importer(PreviewImporter)  -> (artifact id: 'fc6706beb7ae7cf0ce58d98a74054653') in 0.021359 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Tile Palettes/Overworld_78.asset
+  artifactKey: Guid(1de89b8223fc572489e3db7602d6a467) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_78.asset using Guid(1de89b8223fc572489e3db7602d6a467) Importer(PreviewImporter)  -> (artifact id: 'b4703f4eca37216c21db9b3f2728d8e8') in 0.019164 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Tile Palettes/Overworld_99.asset
+  artifactKey: Guid(b6937371c7c3bae428ff832d97cc8f20) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_99.asset using Guid(b6937371c7c3bae428ff832d97cc8f20) Importer(PreviewImporter)  -> (artifact id: '74699848c409843d7710c05be10034c8') in 0.024337 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Tile Palettes/Overworld_102.asset
+  artifactKey: Guid(a9f5aeb3f5f525841b242c67dfddb77c) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_102.asset using Guid(a9f5aeb3f5f525841b242c67dfddb77c) Importer(PreviewImporter)  -> (artifact id: '3653bf281fa546a1cc3093335246b664') in 0.024927 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/Tile Palettes/Overworld_104.asset
+  artifactKey: Guid(b52a4454308274f4b967e8c5b697936a) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_104.asset using Guid(b52a4454308274f4b967e8c5b697936a) Importer(PreviewImporter)  -> (artifact id: '85bc9fbfbe7fc225d2ca7f2c7b82e8ef') in 0.022987 seconds
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Tile Palettes/Overworld_108.asset
+  artifactKey: Guid(cc7312ab326713345b278ae8d3f21bbd) Importer(PreviewImporter)
+Start importing Assets/Tile Palettes/Overworld_108.asset using Guid(cc7312ab326713345b278ae8d3f21bbd) Importer(PreviewImporter)  -> (artifact id: '2fbe3da6f8949fba571299569e91c383') in 0.026357 seconds
+Number of asset objects unloaded after import = 3
